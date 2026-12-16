@@ -12,3 +12,7 @@ Filene her er generert. Endre originalen, og bygg på nytt med byggeskriptene i 
 2. `py ikon.py <denne mappa>`
 3. `py -m http.server 8765 --directory <denne mappa>` og `py test.py`
 4. Commit og push. Elevene får ny versjon neste gang de åpner appen med nett.
+
+## Lisens
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.no). Fritt å dele og bearbeide, også i egen undervisning, så lenge kilden oppgis. Visningene er laget for opplæring og erstatter ikke produsentdata, standarder eller faglig vurdering.

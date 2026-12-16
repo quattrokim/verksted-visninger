@@ -1,6 +1,6 @@
 // Lagrer alle visningene på enheten slik at de virker uten nett.
 // Øk VERSJON ved hver endring, ellers beholder elevene den gamle kopien.
-const VERSJON = "v1";
+const VERSJON = "v2";
 const CACHE = "verksted-" + VERSJON;
 const FILER = [
   "./",
